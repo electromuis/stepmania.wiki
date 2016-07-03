@@ -1,3 +1,10 @@
+Stepmania-Event Releases
+------
+Here is the first test-release, still has loads of bugs and missing features. But It's a function 4 player stepmania 5!
+
+https://drive.google.com/file/d/0BzUE8dqcc1ywWDMyOEt3cXJKN1U/view?usp=sharing
+
+
 Hey, listen!
 -------
 The docs need a TON of work! Please ask on the forums and suggest anything you think should be in here. We devs know way too much detailed technical stuff and it's hard to pick up what people actually want to know - so any requests for documentation are really welcomed.
