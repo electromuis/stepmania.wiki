@@ -3,9 +3,11 @@ Stepmania-Event Releases
 Here is the first test-release, still has loads of bugs and missing features. But It's a function 4 player stepmania 5!
 
 Initial installer for people to try
+
 Test v1: https://drive.google.com/file/d/0BzUE8dqcc1ywWDMyOEt3cXJKN1U/view?usp=sharing
 
 Edit speedmod by holding up or down and pressing reversed arrow on song selection
+
 Test v2: https://drive.google.com/file/d/0BzUE8dqcc1ywYVRwblJRTV9lWjA/view?usp=sharing
 
 
